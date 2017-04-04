@@ -1,8 +1,17 @@
 Welcome to the ITC136 wiki!
 
 # Linux Commands!
-
-* PWD - Print Working Directory
-* ls - list
+## Who
+* whoami --> user information
+## Where
+* pwd --> Print Working Directory
+## What
+* ls --> list
 * <-> is known as a flag, e.g. ls -l
+##Navigation
+* cd --> change directory
+
+
+
+
 
