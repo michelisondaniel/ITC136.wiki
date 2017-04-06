@@ -8,5 +8,5 @@ http://bellard.org/jslinux/
 
 This will be my zone for notes and assignments and yadda yadda...
 
-
+![](https://www.walldevil.com/wallpapers/a52/wallpaper-linux-animals-pictures-penguin-penguins-albums.jpg)
 
