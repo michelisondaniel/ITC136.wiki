@@ -1,4 +1,5 @@
 ### Class Notes 
 
-**April 18, 2017**
+[[**April 18, 2017**]]
+
 
