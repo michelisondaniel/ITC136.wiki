@@ -12,3 +12,4 @@ This will be my zone for notes and assignments and yadda yadda...
 
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#)
 
+[[Class Notes ITC 136]]
