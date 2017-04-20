@@ -18,7 +18,10 @@ A Creative Commons license is generally for artistic types of material and holds
 * ps aux | more - displays PID info and usage for % for all process
     * VSZ - Virtual Size in kilobytes
     * TTY - what console it's being displayed on
+    * RSS - real memory size
 * | allows  you too tie multiple utilities together
+* cron - scheduled tasks running things constantly in the background type stuff
+* | grep(space)<search term>
 
 
 
