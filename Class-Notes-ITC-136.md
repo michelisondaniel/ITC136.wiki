@@ -1,4 +1,4 @@
-### Class Notes 
+## Class Notes 
 
 **April 18, 2017**
 
@@ -9,6 +9,16 @@ When under the General Public Licensing there are certain requirements that need
 A Creative Commons license is generally for artistic types of material and holds restraints on intellectual property. 
 
 [Licensing](https://choosealicense.com/)
+
+**April 20, 2017**
+
+### Linux Command Line
+* ps - running processes
+* ps aux - all running system process 
+* ps aux | more - displays PID info and usage for % for all process
+    * VSZ - Virtual Size in kilobytes
+    * TTY - what console it's being displayed on
+* | allows  you too tie multiple utilities together
 
 
 
