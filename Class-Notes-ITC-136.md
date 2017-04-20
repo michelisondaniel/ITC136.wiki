@@ -23,5 +23,9 @@ A Creative Commons license is generally for artistic types of material and holds
 * cron - scheduled tasks running things constantly in the background type stuff
 * | grep(space)\<search term\>
 * kill \<pid\>
-
+* top - displays resources used by a program
+    * swap displays ram memory that is being used by hard drive
+* lsof - list of open files - root is suggested for this taks.
+* man(space)\<command\> - brings up the manual page of a command
+* lsof | less > more - less gives you search options with / and better navigation
 
