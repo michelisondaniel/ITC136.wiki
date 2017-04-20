@@ -32,3 +32,8 @@ A Creative Commons license is generally for artistic types of material and holds
 * To open a file:
    * locate it's bin file e.g. whereis libreoffice
    * /usr/bin/libreoffice& - the ampersand allows terminal use once the file is executed
+
+### Permissions
+
+* Read, Write, Execute d rwx rwx rwx directory, owner, group, everyone.
+* Chmod (new permissions) to change file permission find the right number
