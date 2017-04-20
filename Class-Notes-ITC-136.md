@@ -22,6 +22,6 @@ A Creative Commons license is generally for artistic types of material and holds
 * | allows  you too tie multiple utilities together
 * cron - scheduled tasks running things constantly in the background type stuff
 * | grep(space)\<search term\>
-* kill pid
+* kill \<pid\>
 
 
