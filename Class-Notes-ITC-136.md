@@ -21,7 +21,7 @@ A Creative Commons license is generally for artistic types of material and holds
     * RSS - real memory size
 * | allows  you too tie multiple utilities together
 * cron - scheduled tasks running things constantly in the background type stuff
-* | grep(space)<search term>
+* | grep(space)\<search term\>
 
 
 
