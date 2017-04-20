@@ -28,4 +28,7 @@ A Creative Commons license is generally for artistic types of material and holds
 * lsof - list of open files - root is suggested for this taks.
 * man(space)\<command\> - brings up the manual page of a command
 * lsof | less > more - less gives you search options with / and better navigation
-
+* pstree | less - displays the operations tree 
+* To open a file:
+   * locate it's bin file e.g. whereis libreoffice
+   * /usr/bin/libreoffice& - the ampersand allows terminal use once the file is executed
