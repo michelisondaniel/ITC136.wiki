@@ -1,4 +1,6 @@
-## Class Notes 
+# Class Notes
+ 
+## Week 3
 
 **April 18, 2017**
 
@@ -37,3 +39,9 @@ A Creative Commons license is generally for artistic types of material and holds
 
 * Read, Write, Execute d rwx rwx rwx directory, owner, group, everyone.
 * Chmod (new permissions) to change file permission find the right number
+
+## Week 4
+
+**April 25, 2017**
+
+
