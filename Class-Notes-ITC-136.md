@@ -44,8 +44,14 @@ A Creative Commons license is generally for artistic types of material and holds
 
 **April 25, 2017**
 
-* SSH - Secure Login Shell, a secure remote access tool.
-   * Good for Linux and Mac, but not as secure when it comes to Windows.\
+* SSH - Secure Login Shell - a secure remote access tool.
+   * Good for Linux and Mac, but not as secure when it comes to Windows.
 * Daemon - Server Side Service Tools
 * SCP - Secure Copy - Very similar to SFTP; Creates a secure connection for encrypted file transfers. SCP is generally easier to use on Linux. 
+
+**Review Chapter 4**
+
+* Productivity software
+   * LibreOffice forked from OpenOffice and Oracle to maintain the OpenSourced mentality. [LibreOffice](https://www.libreoffice.org/)
+   * Gimp OpenSourced photoshop and illustrator. [Gimp Site](https://www.gimp.org/)
  
