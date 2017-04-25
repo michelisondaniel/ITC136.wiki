@@ -61,5 +61,7 @@ A Creative Commons license is generally for artistic types of material and holds
     * C++ - is the object oriented version of C. 
         * Both are compiling languages like Java, which are now all low level languages, compared to Python and such.
     * Java - OS independent, "Write once, run anywhere." Runs off of a JVM, Java Virtual Machine, and does it's own internal processing.
-    * 
+    
+
+* Git commands [The GitCheatSheet](https://github.com/oscarwanless/gitcheatsheet)
  
