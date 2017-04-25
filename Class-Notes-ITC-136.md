@@ -54,4 +54,12 @@ A Creative Commons license is generally for artistic types of material and holds
 * Productivity software
    * LibreOffice forked from OpenOffice and Oracle to maintain the OpenSourced mentality. [LibreOffice](https://www.libreoffice.org/)
    * Gimp OpenSourced photoshop and illustrator. [Gimp Site](https://www.gimp.org/)
+
+* Programming Languages
+    * Perl - The Utopian Anarchist language.
+    * Python - Object oriented programming with an emphasis on syntax and symantics
+    * C++ - is the object oriented version of C. 
+        * Both are compiling languages like Java, which are now all low level languages, compared to Python and such.
+    * Java - OS independent, "Write once, run anywhere." Runs off of a JVM, Java Virtual Machine, and does it's own internal processing.
+    * 
  
