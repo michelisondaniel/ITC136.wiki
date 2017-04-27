@@ -1,4 +1,4 @@
-# Class Notes
+# Class Notes   ![MJ](http://cdn.niketalk.com/9/97/50x50px-ZC-9782db8f_10yl8qe.gif)
  
 ## Week 3
 
