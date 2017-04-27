@@ -2,7 +2,7 @@
  
 ## Week 3
 
-**April 18, 2017**
+**Tuesday, April 18, 2017**
 
 Freeware and OpenSource information generally falls under a specific type of licensing.
 
@@ -12,7 +12,7 @@ A Creative Commons license is generally for artistic types of material and holds
 
 [Licensing](https://choosealicense.com/)
 
-**April 20, 2017**
+**Thursday, April 20, 2017**
 
 ### Linux Command Line
 * ps - running processes
@@ -42,7 +42,7 @@ A Creative Commons license is generally for artistic types of material and holds
 
 ## Week 4
 
-**April 25, 2017**
+**Tuesday, April 25, 2017**
 
 * SSH - Secure Login Shell - a secure remote access tool.
    * Good for Linux and Mac, but not as secure when it comes to Windows.
@@ -65,3 +65,6 @@ A Creative Commons license is generally for artistic types of material and holds
 
 * Git commands [The GitCheatSheet](https://github.com/oscarwanless/gitcheatsheet)
  
+**Thursday, April 27, 2017**
+
+* Git is not the same thing as GitHub... Mind Blown! ![Mind Blown](https://s-media-cache-ak0.pinimg.com/originals/47/fc/f0/47fcf050192a3669988cc79ef5215950.gif)
