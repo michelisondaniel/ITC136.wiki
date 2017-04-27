@@ -79,3 +79,10 @@ A Creative Commons license is generally for artistic types of material and holds
 
 * The Git Desktop app... if you like it use it. 
 * The pull request allows you to freeze time and merge a branch to the master. Pull requests show all the changes that are being made with the merge. The freeze time aspect gives you the ability to go back to before the merge took place. The same is applicable to commits, because GitHub has a full history of all repositories. 
+
+
+### GitHub on the command line con Linux
+```
+git config --global user.name "IamThatIam"
+git config --global user.email "IamThatIam@Iam.com"
+```
