@@ -72,3 +72,5 @@ A Creative Commons license is generally for artistic types of material and holds
 
 ![Mind Blown](https://s-media-cache-ak0.pinimg.com/originals/47/fc/f0/47fcf050192a3669988cc79ef5215950.gif)
 * Github for noobs makes me wanna ^^^^^
+
+* The gitignore tells the repository what to ignore in the operating system files. [GitIgnore Constructor](https://www.gitignore.io/)
