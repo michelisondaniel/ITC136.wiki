@@ -67,4 +67,6 @@ A Creative Commons license is generally for artistic types of material and holds
  
 **Thursday, April 27, 2017**
 
-* Git is not the same thing as GitHub... Mind Blown! ![Mind Blown](https://s-media-cache-ak0.pinimg.com/originals/47/fc/f0/47fcf050192a3669988cc79ef5215950.gif)
+* Git is not the same thing as GitHub... Mind Blown!
+![Mind Blown](https://s-media-cache-ak0.pinimg.com/originals/47/fc/f0/47fcf050192a3669988cc79ef5215950.gif)
+*Github for noobs makes me wanna ^^^^^
