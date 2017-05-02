@@ -1,0 +1,14 @@
+```
+apt-get install vim
+apt-get install openssh-server
+ls -ltra
+vim sshd_config 
+  cp sshd_config sshd_config.orig
+  vim sshd_config
+   pwd
+   ls -l
+ 
+  diff sshd_config sshd_config.orig
+
+  ls -ltra
+```
