@@ -15,3 +15,5 @@ vim sshd_config
 
   ls -ltra
 ```
+
+* This is in system d... the command ``` systemctl restart sshd ``` will restart the ssh with the changes made tot he system config file
