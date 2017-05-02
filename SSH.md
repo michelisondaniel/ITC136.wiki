@@ -21,3 +21,7 @@ vim sshd_config
 * ``` systemctl status ``` \<appname\> ``` sshd ``` which in this case is sshd.
 
 * ``` ifconfig | less ``` Describes what network interfaces are running. 
+
+* lo - is the local server or your local ip address
+
+* eth0 - is our ethernet connection on campus the IP address from the internet connection will allow you to gain access to a CPU through PuTTy.
