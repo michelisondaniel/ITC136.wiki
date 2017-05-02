@@ -1,7 +1,10 @@
+## SSH Config Stuff
+
 ```
 apt-get install vim
 apt-get install openssh-server
 ls -ltra
+cd /etc/ssh
 vim sshd_config 
   cp sshd_config sshd_config.orig
   vim sshd_config
