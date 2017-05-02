@@ -8,5 +8,9 @@
 
 *Before I can commit I must add the file to my git repository as something in need of a commit, allowing it to be successfully pushed up. ![Add](https://github.com/michelisondaniel/ITC136/blob/master/Images/GitImages/adding.PNG)
 
+* Here is my file in the directory ![LS -L](https://github.com/michelisondaniel/ITC136/blob/master/Images/GitImages/newfile%20is%20tehre.PNG)
+
 * I perform the commit ![The Commit](https://github.com/michelisondaniel/ITC136/blob/master/Images/GitImages/commit.PNG)
+
+
 
