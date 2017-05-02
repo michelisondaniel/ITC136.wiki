@@ -18,4 +18,6 @@ vim sshd_config
 
 * This is in system d... the command ``` systemctl restart sshd ``` will restart the ssh with the changes made tot he system config file
 
-* ``` systemctl status ``` \<appname\> ``` sshd ``` which in this case is sshd
+* ``` systemctl status ``` \<appname\> ``` sshd ``` which in this case is sshd.
+
+* ``` ifconfig | less ``` Describes what network interfaces are running. 
