@@ -1,6 +1,8 @@
 # Class Notes   
 
-![MJ](http://cdn.niketalk.com/9/97/50x50px-ZC-9782db8f_10yl8qe.gif) ![Hah Sudo](https://github.com/michelisondaniel/ITC136/blob/master/Images/sudo-sudoers-make-me-sandwich.png)
+![MJ](http://cdn.niketalk.com/9/97/50x50px-ZC-9782db8f_10yl8qe.gif) 
+
+![Hah Sudo](https://github.com/michelisondaniel/ITC136/blob/master/Images/sudo-sudoers-make-me-sandwich.png)
  
 ## Week 3
 
