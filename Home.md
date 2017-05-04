@@ -14,3 +14,5 @@ This will be my zone for notes and assignments and yadda yadda...
 
 [[Class Notes ITC 136]]
 
+![Hah Sudo](https://github.com/michelisondaniel/ITC136/blob/master/Images/sudo-sudoers-make-me-sandwich.png)
+
