@@ -1,5 +1,7 @@
 ## I'm doing my work!
 
+In order to create users it's rather simple, after using the `sudo su` command you can use the `adduser \<username\>' and it will prompt you through creating passwords and their given name and what not. 
+
 * Success!
 
 ![Inside](https://github.com/michelisondaniel/ITC136/blob/master/Images/Bobadam.PNG)
