@@ -5,6 +5,8 @@ In order to create users it's rather simple, after using the `sudo su` command y
 In order to gain remote access to another computers user profiles you need an SSH client PuTTY is a free windows based SSH client. Which looks like this initially. 
 ![Putty](https://github.com/michelisondaniel/ITC136/blob/master/Images/putty.PNG)
 
+You can also login via ssh using the terminal in linux with the `#ssh <username>@<remote IP address> #ssh myusername@172.33.67.123 `
+
 For installing the ssh server and configuring it, as well as finding your IP address for your personal machine that information can be found here on my [[SSH]] Page
 
 * Success!
