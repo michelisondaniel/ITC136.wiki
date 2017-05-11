@@ -3,10 +3,10 @@
 1. & 2. To see who is logged into your computer whether it's through the terminal or a remote SSH client such as puTTY, the `w`, `users` and the `who` commands will display all users currently logged into this machine.
 
 3. In order to disable a user following this set of commands will accomplish the task:
-    * vipw - this will prompt you for a text editor to choose from and allow you to edit the /etc/passwd file
+    * vipw - this will prompt you for a text editor to choose from and allow you to edit the `/etc/passwd` file
     * Once in the editor you can find the user name you'd like to edit. 
         * Most users names will look like `<username>:x:500:500:User Name:/home/username:/bin/bash`
-        * Changing the end of the user name file in the /etc/passwd from `/bin/bash` to `/bin/nologin` will accomplish the diasble.
+        * Changing the end of the user name file in the `/etc/passwd` from `/bin/bash` to `/bin/nologin` will accomplish the diasble.
 
 4. & 6. In order to log a user out and kill all the processes ran by them the `pkill -KILL -u <username>` you must be root in order to do this
 
