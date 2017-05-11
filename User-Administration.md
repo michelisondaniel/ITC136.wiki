@@ -4,6 +4,8 @@
 
 * In order to log a user out and kill all the processes ran by them the `pkill -KILL -u <username>` you must be root in order to do this
 
+* To remove a user the `deluser <username> will get rid of the user. To get rid of the user and the corresponding home directory the `deluser --remove-home <username>` does the job.
+
 * In order to put a file in the home directory of every user you create first you should become root. This will put the `Welcome.txt` into every new users home directory. Use this set of commands:
  ```
 cd /etc/skel
