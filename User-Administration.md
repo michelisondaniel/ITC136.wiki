@@ -1,6 +1,6 @@
 # Linux User Administration
 
-* To see who is logged into your computer whether it's through the terminal or a remote SSH client such as puTTY, the `w` `users` and the `who` commands will display all users currently logged into this machine.
+* To see who is logged into your computer whether it's through the terminal or a remote SSH client such as puTTY, the `w`, `users` and the `who` commands will display all users currently logged into this machine.
 
 * In order to log a user out and kill all the processes ran by them the `pkill -KILL -u <username>` you must be root in order to do this
 
