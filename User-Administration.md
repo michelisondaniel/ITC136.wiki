@@ -4,9 +4,9 @@
 
 * In order to log a user out `pkill -KILL -u <username>` you must be root in ourder to do this
 
-* In order to put a file in the home directory of every user you create first you should become root. Then:
- ```cd /etc/skel
+* In order to put a file in the home directory of every user you create first you should become root. This will put the `Welcome.txt` into every new users home directory. Then:
+ ```
+cd /etc/skel
      ls -la
         echo "Hello World" >> Welcome.txt
    ``` 
-This will put the `Welcome.txt` into every new users home directory.
