@@ -16,7 +16,7 @@ vim sshd_config
   ls -ltra
 ```
 
-the `cp sshd_config sshd_config.orig ` is used to create a cp of the original config file for those just in case moments. 
+the `cp sshd_config sshd_config.orig ` is used to create a copy of the original config file for those just in case moments. 
 
 * This is in system d... the command ``` systemctl restart sshd ``` will restart the ssh with the changes made tot he system config file
 
