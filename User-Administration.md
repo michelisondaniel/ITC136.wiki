@@ -10,3 +10,4 @@ cd /etc/skel
      ls -la
         echo "Hello World" >> Welcome.txt
    ``` 
+* To display a script or have it execute each time a user logs in putting it into the `.profile` file with vim in the `/etc/skel` directory it will then display with each login of a new user in the terminal. 
