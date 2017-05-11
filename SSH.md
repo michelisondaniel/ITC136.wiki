@@ -22,7 +22,7 @@ the `cp sshd_config sshd_config.orig ` is used to create a copy of the original 
 
 * ``` systemctl status ``` \<appname\> ``` sshd ``` which in this case is sshd.
 
-* ``` ifconfig | less ``` Describes what network interfaces are running. 
+* ``` ifconfig | less ``` Describes what network interfaces are running, and displays the IP address as well via the lo and eth0 described below.
 
 * lo - is the local server or your local ip address
 
