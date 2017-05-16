@@ -24,7 +24,8 @@
 * Toggle between windows: `Crtl+W, Crtl+W`
 
 * To write and quit: `:wq`
-* To quit withouth writing: `:q`
+* To quit without writing: `:q`
+* To force quit without writing: `:q!`
 
 ### Searching and replacing
 
