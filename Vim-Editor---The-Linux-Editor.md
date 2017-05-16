@@ -1,4 +1,35 @@
-# Vim Text Editor
-
 ![Cheat Sheet](http://www.viemu.com/vi-vim-cheat-sheet.gif)
 
+# Vim Cheat Sheet
+## Command Line
+
+`:`  is the way to interact while in command mode
+
+### To find a line :34
+* Goes to line 34
+* Go to start of line: 0
+* Go to end of line: $
+
+* Go to end of page:  :$
+* Go to beginning of page:  `:0` or `gg` from anywhere
+
+### File Commands
+* Delete a line: `dd`
+* Undo: `u`
+
+
+### View Multiple files
+
+* `:split ~/.bashrc`
+* Toggle between windows: `Crtl+W, Crtl+W`
+
+* To write and quit: `:wq`
+* To quit withouth writing: `:q`
+
+### Searching and replacing
+
+* To search for a file use `/<word you're looking>` the `n` key allows you to scroll to the next location of the word.
+
+### Modes
+* `i` = insert mode
+* `esc` returns to command mode
