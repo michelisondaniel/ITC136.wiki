@@ -16,3 +16,7 @@ This will be my zone for notes and assignments and yadda yadda...
 
 ![Hah Sudo](https://github.com/michelisondaniel/ITC136/blob/master/Images/sudo-sudoers-make-me-sandwich.png)
 
+
+
+[http://frugalbrothers.com/gfiblog/yet-another-sysadmins-compendium-of-cheat-sheets/](Compendium of Cheat Sheets)
+
