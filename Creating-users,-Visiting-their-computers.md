@@ -9,6 +9,9 @@ You can also login via ssh using the terminal in linux with the `#ssh <username>
 
 For installing the ssh server and configuring it, as well as finding your IP address for your personal machine that information can be found here on my [[SSH]] Page
 
+In order to find your IP address on a linux system which is necessary for allowing others to gain access to your computer. the `ifconfig` command in terminal is what is necessary you can find the IP address under the `eth0` portion of the `ifconfig` view. 
+![ifconfig](https://github.com/michelisondaniel/ITC136/blob/master/Images/ifconfig.PNG)
+
 * Success!
 
 ![Inside](https://github.com/michelisondaniel/ITC136/blob/master/Images/Bobadam.PNG)
