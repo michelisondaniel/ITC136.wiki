@@ -29,7 +29,7 @@
 
 ### Searching and replacing
 
-* To search for a file use `/<word you're looking>` the `n` key allows you to scroll to the next location of the word.
+* To search for a file use `/<word you're looking for>` the `n` key allows you to scroll to the next location of the word.
 
 ### Modes
 * `i` = insert mode
