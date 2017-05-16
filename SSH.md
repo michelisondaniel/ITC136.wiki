@@ -15,7 +15,7 @@ vim sshd_config
 
   ls -ltra
 ```
-After the `vim sshd_config` command is entered and the vim editor is brought up, scrolling down the page until `#Password Authentication yes` is displayed. Remove the `#` to uncomment this line of code which will enable password authentication for others users to gain access to your computer remotely. 
+After the `vim sshd_config` command is entered and the vim editor is brought up, scrolling down the page until `#PasswordAuthentication yes` is displayed. Remove the `#` to uncomment this line of code which will enable password authentication for others users to gain access to your computer remotely. 
 ![ssh config](https://github.com/michelisondaniel/ITC136/blob/master/Images/ssh%20config.PNG)
 
 the `cp sshd_config sshd_config.orig ` is used to create a copy of the original config file for those just in case moments. 
