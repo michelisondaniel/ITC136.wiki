@@ -23,8 +23,10 @@
 * `:split ~/.bashrc`
 * Toggle between windows: `Crtl+W, Crtl+W` or `Crtl w w`
 
+* To force write and quit: `:wq!`
 * To write and quit: `:wq`
 * To quit without writing: `:q`
+* To write without quiting: `:w`
 * To force quit without writing: `:q!`
 
 ### Searching and replacing
