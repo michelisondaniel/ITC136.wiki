@@ -10,7 +10,7 @@
 * Go to start of line: `0`
 * Go to end of line: `$`
 
-* Go to end of page:  ```:$``` or ```shift+g```
+* Go to end of page:  `:$` or `shift+g`
 * Go to beginning of page:  `:0` or `gg` from anywhere
 
 ### File Commands
