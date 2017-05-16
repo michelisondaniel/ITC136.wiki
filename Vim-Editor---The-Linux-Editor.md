@@ -5,12 +5,12 @@
 
 `:`  is the way to interact while in command mode
 
-### To find a line :34
-* Goes to line 34
-* Go to start of line: 0
-* Go to end of line: $
+### To find a line
+* `:34` Goes to line 34
+* Go to start of line: `0`
+* Go to end of line: `$`
 
-* Go to end of page:  :$
+* Go to end of page:  `:$`
 * Go to beginning of page:  `:0` or `gg` from anywhere
 
 ### File Commands
@@ -21,7 +21,7 @@
 ### View Multiple files
 
 * `:split ~/.bashrc`
-* Toggle between windows: `Crtl+W, Crtl+W`
+* Toggle between windows: `Crtl+W, Crtl+W` or `Crtl w w`
 
 * To write and quit: `:wq`
 * To quit without writing: `:q`
