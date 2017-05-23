@@ -88,3 +88,5 @@ A Creative Commons license is generally for artistic types of material and holds
 git config --global user.name "IamThatIam"
 git config --global user.email "IamThatIam@Iam.com"
 ```
+
+**May 23, 2017** 
