@@ -90,3 +90,9 @@ git config --global user.email "IamThatIam@Iam.com"
 ```
 
 **May 23, 2017** 
+
+### Linux command prompts 
+* Disk Free `df -h` displays the usage of your free disks
+* Disk usage `du -h` displays the file systems disk usage
+* `env | less` displays system information about the current environment
+* Creating a variable in linux is totally possibly `myvar = $(command can be anything, it will store the output as a variable known as myvar)` 
