@@ -101,3 +101,14 @@ git config --global user.email "IamThatIam@Iam.com"
 ### Writing Scripts
 
 * Two types of scripts ones that _gather user input_ and those _which get info from the environment_ around them.
+    * Machine info scripts - Those which gather info from the environment
+    
+ * Example of bash `if/else` script.
+
+```
+if [test]; then
+    (true clause)
+else 
+    (false clause)
+fi
+```
