@@ -35,7 +35,7 @@
 ### Searching and replacing
 
 * To search for a file use `/<word you're looking for>` the `n` key allows you to scroll to the next location of the word.
-* To replace a world `:%s/old/new/g` to replace globally and confirm it `:%s/old/new/gc`
+* To replace a word `:%s/old/new/g` to replace globally and confirm it `:%s/old/new/gc`
 ### Modes
 * `i` = insert mode
 * `esc` returns to command mode
