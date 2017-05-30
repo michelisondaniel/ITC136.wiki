@@ -1,6 +1,9 @@
 ![Cheat Sheet](http://www.viemu.com/vi-vim-cheat-sheet.gif)
 
 # Vim Cheat Sheet
+
+`vim <filename>` opens up a vim file with said name. 
+
 ## Command Line
 
 `:`  is the way to interact while in command mode
