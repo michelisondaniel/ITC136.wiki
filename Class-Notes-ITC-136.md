@@ -114,4 +114,12 @@ else
     (false clause)
 fi
 ```
-* Nested if then statements exist using `elif` prior to `else`.
+* Nested `if` then statements exist using `elif` prior to `else`.
+
+* For Loops!! 
+
+``` 
+for user in $(cat/etc/passwd |awk {print$1}); do
+    usermod -L $user
+done
+```
