@@ -108,7 +108,10 @@ git config --global user.email "IamThatIam@Iam.com"
 ```
 if [test]; then
     (true clause)
+elif [test]; then
+    (elif clause)
 else 
     (false clause)
 fi
 ```
+* Nested if then statements exist using `elif` prior to `else`.
