@@ -96,3 +96,8 @@ git config --global user.email "IamThatIam@Iam.com"
 * Disk usage `du -h` displays the file systems disk usage
 * `env | less` displays system information about the current environment
 * Creating a variable in linux is totally possibly `myvar = $(command can be anything, it will store the output as a variable known as myvar)` 
+
+**May 30, 2017**
+### Writing Scripts
+
+* Two types of scripts ones that _gather user input_ and those _which get info from the environment_ around them.
