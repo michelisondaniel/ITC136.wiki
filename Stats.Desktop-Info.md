@@ -1,8 +1,8 @@
 ### Stats.Desktop How To
 
-* In order for this to function properly the `stats` file needs to be located in the `/usr/local/bin/` folder.
+* In order for this to function properly the `stats` file needs to be located in the `/usr/local/bin/` folder. This file must be executable via the `chmod +x` command. 
 
-* The `stats.desktop` file needs to be located in the `/usr/share/applications/` folder. 
+* The `stats.desktop` file needs to be located in the `/usr/share/applications/` folder. This file also most have executable permissions as well. 
 
 ```
 [Desktop Entry]
@@ -17,5 +17,7 @@ Categories=Utility;Application;
 ```
 
 * The above is the actual `stats.desktop` contents. The icon tag has the path and location of the icon that I am using. Which is this handy little image here. 
+![Icon.Stats](https://github.com/michelisondaniel/ITC136/blob/master/Images/Sonic-icon.png)
+
 
 
