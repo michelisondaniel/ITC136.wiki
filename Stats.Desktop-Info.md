@@ -17,6 +17,7 @@ Categories=Utility;Application;
 ```
 
 * The above is the actual `stats.desktop` contents. The icon tag has the path and location of the icon that I am using. Which is this handy little image here. 
+
 ![Icon.Stats](https://github.com/michelisondaniel/ITC136/blob/master/Images/Sonic-icon.png)
 
 
